@@ -6,8 +6,8 @@ libraries:
     path: libs/VSharp
     upstream_branch: main
     work_branch: vt/asm
-    base_commit: 2c2c46c81ab2cfcc4feee914ee206900af4baacf
-    version: 1.6.0
+    base_commit: e40ad75d88ac7f4e771df6dedcc7768538663b5c
+    version: 1.9.0
     sync_commit: b1584ab46d6a8eab6fbbc91418c20d7cb8186a16
     path_bases:
       "VSharp.Asm/AppleClientAssertion.cs": b1584ab46d6a8eab6fbbc91418c20d7cb8186a16

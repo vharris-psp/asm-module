@@ -1,5 +1,5 @@
 version: 0.1.0
-vt_version: 1.8.2
+vt_version: 1.9.0
 project_file: asm.csproj
 dependencies:
 - VTProjectSDK
