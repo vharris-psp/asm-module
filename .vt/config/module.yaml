@@ -1,0 +1,18 @@
+contract: vt-module/v1
+id: asm
+display_name: asm
+language: csharp
+entrypoint: vt-module-asm
+asset_pattern: vt-module-asm-{os}-{arch}
+protocol:
+  minimum: 1.1
+  maximum: 1.x
+capabilities:
+- storage.sqlite.v1
+agent_components: []
+sdk:
+  name: VTModuleSDK
+  mode: source
+  path: libs/VTModuleSDK
+  project: dotnet/src/Vt.ModuleSdk/Vt.ModuleSdk.csproj
+...

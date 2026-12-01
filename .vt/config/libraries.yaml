@@ -1,0 +1,27 @@
+schema: 1
+libraries:
+  VSharp:
+    repository: vharris-psp/VSharp
+    url: https://github.com/vharris-psp/VSharp.git
+    path: libs/VSharp
+    upstream_branch: main
+    work_branch: vt/asm
+    base_commit: 2c2c46c81ab2cfcc4feee914ee206900af4baacf
+    version: 1.6.0
+    sync_commit: b1584ab46d6a8eab6fbbc91418c20d7cb8186a16
+    path_bases:
+      "VSharp.Asm/AppleClientAssertion.cs": b1584ab46d6a8eab6fbbc91418c20d7cb8186a16
+      "VSharp.Asm/AppleSchoolManagerClient.cs": b1584ab46d6a8eab6fbbc91418c20d7cb8186a16
+      "VSharp.Asm/Core/.gitkeep": b1584ab46d6a8eab6fbbc91418c20d7cb8186a16
+      "VSharp.Asm/Models.cs": b1584ab46d6a8eab6fbbc91418c20d7cb8186a16
+      "VSharp.Asm/VSharp.Asm.csproj": b1584ab46d6a8eab6fbbc91418c20d7cb8186a16
+      "VSharp.csproj": b1584ab46d6a8eab6fbbc91418c20d7cb8186a16
+  VTModuleSDK:
+    repository: vharris-psp/VTModuleSDK
+    url: https://github.com/vharris-psp/VTModuleSDK.git
+    path: libs/VTModuleSDK
+    upstream_branch: main
+    work_branch: vt/asm
+    base_commit: a73337bd2507c5792a3989228782f4a7978efa35
+    version: 1.6.0
+...

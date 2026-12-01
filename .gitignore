@@ -1,0 +1,11 @@
+# VT machine-local state
+/.github/agents/
+/.vt/local/
+/.vt/runtime/
+/.vt/.venv/
+/.vt/auth/
+/.vt/cache/
+/.vt/legacy/
+/.vt/tmp/
+/bin/
+/obj/

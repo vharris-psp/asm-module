@@ -1,0 +1,23 @@
+project: asm
+environments: {dev: {role: development, mode: dotnet, targets: {run: {command: [], runtime: dotnet, runner: module-source}, debug: {runner: module-source, runtime: dotnet, command: []}}}}
+schema: vt-project/v1
+type: module
+app_project: asm.csproj
+kind: module
+sign:
+  name: asm
+  project: asm.csproj
+  entitlements: .vt/config/module-entitlements.plist
+  output: executable
+  mode: onefile
+  runtime_identifier: osx-arm64
+  input_directory: artifacts/sign/macos/input
+  output_directory: artifacts/sign/macos/output
+  workflow_artifact: vt-module-asm-osx-arm64-unsigned
+  artifacts:
+  - name: vt-module-asm-osx-arm64
+    input: osx-arm64/vt-module-asm
+    output: osx-arm64/vt-module-asm
+    release_asset: vt-module-asm-osx-arm64
+    entitlements: .vt/config/module-entitlements.plist
+...
