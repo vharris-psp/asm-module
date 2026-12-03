@@ -1,6 +1,6 @@
 [submodule ".vt/sdk"]
 	path = .vt/sdk
-	url = git@github.com:vharris-psp/VTProjectSDK.git
+	url = https://github.com/vharris-psp/VTProjectSDK.git
 	branch = main
 	update = checkout
 [submodule "libs/VSharp"]

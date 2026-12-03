@@ -19,6 +19,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\asm.csproj" />
     <ProjectReference Include="..\..\libs\VSharp\VSharp.Asm\VSharp.Asm.csproj" />
   </ItemGroup>
 

@@ -7,4 +7,5 @@
     <Nullable>enable</Nullable>
   <AssemblyName>vt-module-asm</AssemblyName><PublishAot>true</PublishAot><PublishSingleFile>true</PublishSingleFile><SelfContained>true</SelfContained><InvariantGlobalization>true</InvariantGlobalization></PropertyGroup>
 
-<ItemGroup><ProjectReference Include="libs/VTModuleSDK/dotnet/src/Vt.ModuleSdk/Vt.ModuleSdk.csproj" /><Compile Remove="libs/VTModuleSDK/**/*.cs" /><Compile Remove="tests/**/*.cs" /><ProjectReference Include="libs/VSharp/VSharp.Asm/VSharp.Asm.csproj" /><Compile Remove="libs/VSharp/**/*.cs" /></ItemGroup></Project>
+<ItemGroup><ProjectReference Include="libs/VTModuleSDK/src/dotnet/Vt.ModuleSdk/Vt.ModuleSdk.csproj" /><Compile Remove="libs/VTModuleSDK/**/*.cs" /><Compile Remove="tests/**/*.cs" /><ProjectReference Include="libs/VSharp/VSharp.Asm/VSharp.Asm.csproj" /><Compile Remove="libs/VSharp/**/*.cs" /></ItemGroup>
+<ItemGroup><InternalsVisibleTo Include="Asm.Tests" /></ItemGroup></Project>
